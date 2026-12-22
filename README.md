@@ -1,4 +1,4 @@
-# MNIST Handwritten Digit Recognition
+,# MNIST Handwritten Digit Recognition
 
 Handwritten digit recognition using a Simple Neural Network and a CNN on the MNIST dataset.
 
@@ -9,44 +9,44 @@ Handwritten digit recognition using a Simple Neural Network and a CNN on the MNI
 ## Test Accuracy (measured on the test set)
 | Model | Test Accuracy |
 |-------|---------------|
-| Simple NN | XX.XX% |
-| CNN | XX.XX% |
+| Simple NN | 97.27% |
+| CNN | 98.66% |
 
-**The CNN is better than the Simple NN by X.XX%.**
+**The CNN is better than the Simple NN by 1.39%.**
 
 ## Sample Images
 
 
-![Sample Images](images/sample_images.png)
+![Sample Images](sample_images.png)
 
 
 
 ## Simple NN: Training Plots
 
 
-![Simple NN](images/simple_nn_plots.png)
+![Simple NN](simple_nn_plots.png)
 
 
 
 ## CNN: Training Plots
 
 
-![CNN](images/cnn_plots.png)
+![CNN](cnn_plots.png)
 
 
 
 ## Overfitting
-In the Simple NN, training accuracy rose from 91.47% to 98.53% over 5 epochs, while validation accuracy rose from 95.56% to 97.38%. Training loss kept falling (0.2960 to 0.0501), but validation loss flattened around 0.09. This gap shows mild overfitting: the model fits the training data slightly better than unseen data.
+In the Simple NN, training accuracy rose from 91.47% to 98.53% over 5 epochs, while validation accuracy flattened around 97.3%. Training loss kept falling (0.2960 to 0.0501), but validation loss stopped improving around 0.09. This growing gap shows mild overfitting: the model fits the training data better than unseen data. The CNN shows a similar but smaller gap.
 
 ## Wrong Predictions
 Five digits the CNN predicted incorrectly, with the true and predicted labels:
 
 
 
-![Wrong Predictions](images/wrong_predictions.png)
+![Wrong Predictions](wrong_predictions.png)
 
 
 
 ## Files
 - `mnist_digit_recognition.ipynb`: Colab notebook
-- `images/`: plots used in this README
+- `sample_images.png`, `simple_nn_plots.png`, `cnn_plots.png`, `wrong_predictions.png`: plots used in this README
